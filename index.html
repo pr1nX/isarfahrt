@@ -103,6 +103,21 @@
 
     /* ─── SECTION ─── */
     .section { margin-top: 2.75rem; }
+    .section.event-block { 
+      margin-top: 4.5rem;
+      padding-top: 3rem;
+      border-top: 3px solid var(--isar-light);
+      position: relative;
+    }
+    .section.event-block::before {
+      content: '';
+      position: absolute;
+      top: -3px;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--isar), var(--isar-light), var(--gold));
+    }
 
     .section-label {
       font-size: 0.72rem;
@@ -286,9 +301,9 @@
 
 <!-- ═══════════ HERO ═══════════ -->
 <div class="hero">
-  <p class="hero-eyebrow">🎂 33. Geburtstag · Samstag, 28. Juni</p>
-  <h1>Isar<em>fahrt</em></h1>
-  <p class="hero-sub">Alle Infos auf einen Blick — einfach speichern oder teilen.</p>
+  <p class="hero-eyebrow">🎂 33. Geburtstags-Woche</p>
+  <h1>Alex feiert</h1>
+  <p class="hero-sub">Drei Events — alle Infos auf einen Blick.</p>
 
   <div class="wave-wrap">
     <!-- Primary wave -->
@@ -316,167 +331,272 @@
 <!-- ═══════════ CONTENT ═══════════ -->
 <div class="content">
 
-  <!-- ANREISE -->
-  <div class="section">
-    <p class="section-label">🚆 Anreise & Zeitplan</p>
-    <h2>So kommen wir hin</h2>
+  <!-- EVENT 1: TAXISGARTEN -->
+  <div class="section event-block">
+    <p class="section-label">🍻 Event 1 · Mittwoch, 24. Juni</p>
+    <h2>Lockeres Anstoßen</h2>
     <div class="card">
       <div class="timeline">
-
         <div class="tl-row">
-          <div class="tl-time">09:35</div>
+          <div class="tl-time">19:00</div>
           <div class="tl-body">
-            <div class="tl-title">Abfahrt Donnersbergerbrücke</div>
-            <div class="tl-sub">S-Bahn Richtung Wolfratshausen</div>
-            <span class="sbahn-badge">🚉 S7</span>
+            <div class="tl-title">Taxisgarten</div>
+            <div class="tl-sub">Gemeinsames Anstoßen & Abhängen</div>
           </div>
         </div>
-
-        <div class="tl-row">
-          <div class="tl-time">~10:10</div>
-          <div class="tl-body">
-            <div class="tl-title">Aussteigen: Ebenhausen-Schäftlarn</div>
-            <div class="tl-sub">Von hier aus ca. 30 Minuten Fußweg zur Einstiegsstelle</div>
-          </div>
-        </div>
-
-        <div class="tl-row">
-          <div class="tl-time">10:45</div>
-          <div class="tl-body">
-            <div class="tl-title">Einstieg Schlauchboot 🛶</div>
-            <div class="tl-sub">Bitte pünktlich — die Isar wartet nicht!</div>
-          </div>
-        </div>
-
       </div>
     </div>
-
-    <div class="tip-box">
-      💡 <span>Am besten mit der S-Bahn fahren — sonst muss man das Auto danach wieder abholen. Kein Spaß!</span>
-    </div>
-  </div>
-
-  <!-- TREFFPUNKT -->
-  <div class="section">
-    <p class="section-label">📍 Treffpunkt vor Ort</p>
-    <h2>Einstiegsstelle</h2>
-    <a class="map-btn" href="https://maps.app.goo.gl/UohucWxpLiWmgJZ7A" target="_blank" rel="noopener noreferrer">
+    <a class="map-btn" href="https://maps.app.goo.gl/J4AwBdtETryiC6VV6" target="_blank" rel="noopener noreferrer">
       <span style="font-size:1.4rem;">🗺️</span>
       <span>In Google Maps öffnen</span>
       <span class="arrow">→</span>
     </a>
+    <div class="tip-box">
+      💡 <span>Bringt gerne Snacks mit! Kinder und Partner sind natürlich herzlich eingeladen.</span>
+    </div>
   </div>
 
-  <!-- PACKLISTE -->
-  <div class="section">
-    <p class="section-label">🎒 Packliste</p>
-    <h2>Was mitnehmen?</h2>
-    <div class="card">
-      <div class="pack-item">
-        <span class="pack-icon">🛅</span>
-        <div>
-          <strong>Drybag oder nass-tauglicher Rucksack</strong>
-          <span class="pack-note">Es wird nass — unbedingt wasserfest packen!</span>
+  <!-- EVENT 2: ISARFAHRT -->
+  <div class="section event-block">
+    <p class="section-label">🛶 Event 2 · Samstag, 27. Juni</p>
+    <h2>Isarfahrt – Schlauchbootabenteuer</h2>
+    
+    <!-- ZEITPLAN -->
+    <div style="margin-bottom: 1.5rem;">
+      <p class="section-label" style="margin-bottom: 0.6rem;">🚆 Zeitplan & Anreise</p>
+      <div class="card">
+        <div class="timeline">
+          <div class="tl-row">
+            <div class="tl-time">09:35</div>
+            <div class="tl-body">
+              <div class="tl-title">Abfahrt Donnersbergerbrücke</div>
+              <div class="tl-sub">S-Bahn Richtung Wolfratshausen</div>
+              <span class="sbahn-badge">🚉 S7</span>
+            </div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-time">~10:10</div>
+            <div class="tl-body">
+              <div class="tl-title">Aussteigen: Ebenhausen-Schäftlarn</div>
+              <div class="tl-sub">Von hier aus ca. 30 Minuten Fußweg zur Einstiegsstelle</div>
+            </div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-time">10:45</div>
+            <div class="tl-body">
+              <div class="tl-title">Einstieg Schlauchboot 🛶</div>
+              <div class="tl-sub">Bitte pünktlich — die Isar wartet nicht!</div>
+            </div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-time">16:30–17:00</div>
+            <div class="tl-body">
+              <div class="tl-title">Ausstieg U6 Thalkirchen</div>
+              <div class="tl-sub">Ende der Schlauchbootfahrt</div>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="pack-item">
-        <span class="pack-icon">🩱</span>
-        <div>Badehose / Bikini</div>
+      <div class="tip-box">
+        💡 <span>Am besten mit der S-Bahn fahren — sonst muss man das Auto danach wieder abholen. Kein Spaß!</span>
       </div>
-      <div class="pack-item">
-        <span class="pack-icon">🏖️</span>
-        <div>Handtuch</div>
-      </div>
-      <div class="pack-item">
-        <span class="pack-icon">🧢</span>
-        <div>Cappie oder Hut
-          <span class="pack-note">Schutz vor der Sonne auf dem Wasser</span>
+    </div>
+
+    <!-- TREFFPUNKT -->
+    <div style="margin-bottom: 1.5rem;">
+      <p class="section-label">📍 Treffpunkt Einstiegsstelle</p>
+      <a class="map-btn" href="https://maps.app.goo.gl/UohucWxpLiWmgJZ7A" target="_blank" rel="noopener noreferrer">
+        <span style="font-size:1.4rem;">🗺️</span>
+        <span>In Google Maps öffnen</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+
+    <!-- PACKLISTE -->
+    <div style="margin-bottom: 1.5rem;">
+      <p class="section-label">🎒 Packliste</p>
+      <div class="card">
+        <div class="pack-item">
+          <span class="pack-icon">🛅</span>
+          <div>
+            <strong>Drybag oder nass-tauglicher Rucksack</strong>
+            <span class="pack-note">Es wird nass — unbedingt wasserfest packen!</span>
+          </div>
+        </div>
+        <div class="pack-item">
+          <span class="pack-icon">🩱</span>
+          <div><strong>Badehose/Bikini + T-Shirt</strong>
+            <span class="pack-note">T-Shirt schützt vor der Sonne!</span>
+          </div>
+        </div>
+        <div class="pack-item">
+          <span class="pack-icon">👕</span>
+          <div>Wechselkleidung</div>
+        </div>
+        <div class="pack-item">
+          <span class="pack-icon">🏖️</span>
+          <div>Handtuch</div>
+        </div>
+        <div class="pack-item">
+          <span class="pack-icon">👟</span>
+          <div><strong>Schuhe, die nass werden können</strong>
+            <span class="pack-note">Flipflops eher nicht — Neoprenschuhe/Wasserschuhe sind besser</span>
+          </div>
+        </div>
+        <div class="pack-item">
+          <span class="pack-icon">🧢</span>
+          <div>Cappie oder Hut
+            <span class="pack-note">Schutz vor der Sonne auf dem Wasser</span>
+          </div>
+        </div>
+        <div class="pack-item">
+          <span class="pack-icon">🧴</span>
+          <div>Sonnencreme
+            <span class="pack-note">Auf dem Wasser besonders stark!</span>
+          </div>
+        </div>
+        <div class="pack-item">
+          <span class="pack-icon">💧</span>
+          <div><strong>Trinkwasser</strong>
+            <span class="pack-note">Es wird warm — lieber zu viel als zu wenig</span>
+          </div>
+        </div>
+        <div class="pack-item">
+          <span class="pack-icon">🥪</span>
+          <div><strong>Brotzeit</strong>
+            <span class="pack-note">Keine Einkehrmöglichkeit unterwegs!</span>
+          </div>
+        </div>
+        <div class="pack-item">
+          <span class="pack-icon">🍺</span>
+          <div>Dosenbier 🙂
+            <span class="pack-note">Es wird ein langer Tag — nicht zu viel 😄</span>
+          </div>
+        </div>
+        <div class="pack-item">
+          <span class="pack-icon">🗑️</span>
+          <div>Mülltüten
+            <span class="pack-note">Unsere Isar bleibt sauber!</span>
+          </div>
+        </div>
+        <div class="pack-item">
+          <span class="pack-icon">🧺</span>
+          <div>Jutesack oder Netz
+            <span class="pack-note">Zum Bierkühlen im Wasser 😎</span>
+          </div>
         </div>
       </div>
-      <div class="pack-item">
-        <span class="pack-icon">🩴</span>
-        <div>Adiletten / Badeschlappen</div>
+    </div>
+
+    <!-- SNACKS & ESSEN -->
+    <div style="margin-bottom: 1.5rem;">
+      <p class="section-label">🥨 Snacks & Essen</p>
+      <div class="tip-box" style="margin-bottom: 1rem;">
+        🎒 <span><strong>Jeder bringt bitte etwas mit!</strong> Die folgenden Vorschläge sind nur Ideen — bring mit, worauf du Lust hast! :)</span>
       </div>
-      <div class="pack-item">
-        <span class="pack-icon">🧴</span>
-        <div>Sonnencreme
-          <span class="pack-note">Auf dem Wasser besonders stark!</span>
+      <div class="card">
+        <div style="font-size: 0.92rem; line-height: 1.6;">
+          <div style="padding: 0.6rem 0; border-bottom: 1px solid #f0f4f6;">
+            <strong style="display: block; margin-bottom: 0.3rem;">Wurst & Käse</strong>
+            Landjäger, Kabanossi
+          </div>
+          <div style="padding: 0.6rem 0; border-bottom: 1px solid #f0f4f6;">
+            <strong style="display: block; margin-bottom: 0.3rem;">Backwaren</strong>
+            Belegte Laugenstangen, Brötchen, Brezen, Pizzaschnecken
+          </div>
+          <div style="padding: 0.6rem 0; border-bottom: 1px solid #f0f4f6;">
+            <strong style="display: block; margin-bottom: 0.3rem;">Nüsse</strong>
+            Gemischte Nüsse, Salzstangen
+          </div>
+          <div style="padding: 0.6rem 0;">
+            <strong style="display: block; margin-bottom: 0.3rem;">Obst & Gemüse</strong>
+            Äpfel, Weintrauben, Cocktailtomaten
+          </div>
         </div>
       </div>
-      <div class="pack-item">
-        <span class="pack-icon">💧</span>
-        <div><strong>Trinkwasser</strong>
-          <span class="pack-note">Es wird warm — lieber zu viel als zu wenig</span>
+    </div>
+
+    <!-- REGELN -->
+    <div style="margin-bottom: 1.5rem;">
+      <p class="section-label">📋 Wichtige Regeln & Infos</p>
+      <div class="card">
+        <div class="rule">
+          <span class="rule-icon">🚫</span>
+          <div>
+            <strong>Keine Glasflaschen</strong>
+            <span>Nur Dosen oder Plastikflaschen — Glas ist auf der Isar verboten</span>
+          </div>
+        </div>
+        <div class="rule">
+          <span class="rule-icon">🔇</span>
+          <div>
+            <strong>Keine Musikboxen</strong>
+            <span>Wir genießen die Natur (und uns gegenseitig 😄)</span>
+          </div>
+        </div>
+        <div class="rule">
+          <span class="rule-icon">🍺</span>
+          <div>
+            <strong>Max. 0,5 Promille für den Bootsführer</strong>
+            <span>Wer steuert, trinkt mit Maß</span>
+          </div>
+        </div>
+        <div class="rule">
+          <span class="rule-icon">🌊</span>
+          <div>
+            <strong>Nur im tiefen Wasser fahren</strong>
+            <span>Schlauchboot und Steine sind keine Freunde</span>
+          </div>
+        </div>
+        <div class="rule">
+          <span class="rule-icon">🛢️</span>
+          <div>
+            <strong>Tonne für Wertsachen</strong>
+            <span>Wir bekommen eine wasserdichte Tonne — Handy, Schlüssel & Co. da rein!</span>
+          </div>
         </div>
       </div>
-      <div class="pack-item">
-        <span class="pack-icon">🥪</span>
-        <div><strong>Brotzeit</strong>
-          <span class="pack-note">Keine Einkehrmöglichkeit unterwegs!</span>
-        </div>
-      </div>
-      <div class="pack-item">
-        <span class="pack-icon">🍺</span>
-        <div>Dosenbier 🙂
-          <span class="pack-note">Es wird ein langer Tag — nicht zu viel 😄</span>
-        </div>
+    </div>
+
+    <!-- KOSTEN -->
+    <div>
+      <p class="section-label">💶 Kosten</p>
+      <div class="card" style="padding: 1.2rem 1.5rem;">
+        <p style="font-size: 0.92rem; line-height: 1.6; margin-bottom: 0.8rem;">
+          Ich freue mich sehr, dass ihr so zahlreich zugesagt habt und wir einen schönen Sommertag auf der Isar gemeinsam verbringen. 
+        </p>
+        <p style="font-size: 0.92rem; line-height: 1.6; margin-bottom: 0.6rem;">
+          <strong>Für die Miete der Boote übernehme ich einen größeren Anteil.</strong> Wenn jeder von euch noch <strong>20€</strong> beisteuert, ist der Rest komplett gedeckt.
+        </p>
+        <p style="font-size: 0.82rem; color: #6a8fa0;">
+          Sollte das für jemanden ein Problem sein, gebt mir bitte Bescheid! 🙂
+        </p>
       </div>
     </div>
   </div>
 
-  <!-- KOSTEN -->
-  <div class="section">
-    <p class="section-label">💶 Kosten</p>
-    <h2>Was kostet das?</h2>
+  <!-- EVENT 3: CRÖNLEIN -->
+  <div class="section event-block">
+    <p class="section-label">🎉 Event 3 · Samstag, 27. Juni</p>
+    <h2>Alex & Patrick feiern Geburtstag</h2>
     <div class="card">
-      <div class="cost-placeholder">
-        <div class="soon-icon">🔜</div>
-        <div class="soon-label">Folgt noch</div>
-        <div class="soon-sub">Infos kommen bald!</div>
+      <div class="timeline">
+        <div class="tl-row">
+          <div class="tl-time">19:00</div>
+          <div class="tl-body">
+            <div class="tl-title">Crönlein</div>
+            <div class="tl-sub">Gemeinsames Feiern & Anstoßen in schöner Atmosphäre</div>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
-
-  <!-- REGELN -->
-  <div class="section">
-    <p class="section-label">📋 Bitte beachten</p>
-    <h2>Regeln & Sicherheit</h2>
-    <div class="card">
-      <div class="rule">
-        <span class="rule-icon">🚫</span>
-        <div>
-          <strong>Keine Glasflaschen</strong>
-          <span>Nur Dosen oder Plastikflaschen — Glas ist auf der Isar verboten</span>
-        </div>
-      </div>
-      <div class="rule">
-        <span class="rule-icon">🔇</span>
-        <div>
-          <strong>Keine Musikboxen</strong>
-          <span>Wir genießen die Natur (und uns gegenseitig 😄)</span>
-        </div>
-      </div>
-      <div class="rule">
-        <span class="rule-icon">🍺</span>
-        <div>
-          <strong>Max. 0,5 Promille für den Bootsführer</strong>
-          <span>Wer steuert, trinkt mit Maß</span>
-        </div>
-      </div>
-      <div class="rule">
-        <span class="rule-icon">🌊</span>
-        <div>
-          <strong>Nur im tiefen Wasser fahren</strong>
-          <span>Schlauchboot und Steine sind keine Freunde</span>
-        </div>
-      </div>
-      <div class="rule">
-        <span class="rule-icon">🛢️</span>
-        <div>
-          <strong>Tonne für Wertsachen</strong>
-          <span>Wir bekommen eine wasserdichte Tonne — Handy, Schlüssel & Co. da rein!</span>
-        </div>
-      </div>
+    <a class="map-btn" href="https://maps.app.goo.gl/kU1yW1caWtaRXtZk6" target="_blank" rel="noopener noreferrer">
+      <span style="font-size:1.4rem;">🗺️</span>
+      <span>In Google Maps öffnen</span>
+      <span class="arrow">→</span>
+    </a>
+    <div class="tip-box">
+      💡 <span>Kommt gerne vorbei — wir freuen uns auf euch! 🥳</span>
     </div>
   </div>
 
