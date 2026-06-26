@@ -257,6 +257,79 @@
     .pack-icon { font-size: 1.15rem; flex-shrink: 0; line-height: 1.5; }
     .pack-note { font-size: 0.78rem; color: var(--muted); display: block; margin-top: 0.05rem; }
 
+    /* ─── ROUTE WAYPOINTS ─── */
+    .route-item {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid #f0f4f6;
+    }
+    .route-item:last-child { border-bottom: none; }
+
+    .route-badge {
+      flex-shrink: 0;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      font-family: 'Syne', sans-serif;
+      margin-top: 0.1rem;
+    }
+    .badge-start  { background: #d4f5e2; color: #1a7a4a; }
+    .badge-warn   { background: #fff3cd; color: #9a6700; }
+    .badge-danger { background: #ffe0e0; color: #c0392b; }
+    .badge-end    { background: #f2c94c; color: #5a3e00; }
+
+    .route-text { flex: 1; }
+    .route-title { font-weight: 600; font-size: 0.92rem; line-height: 1.3; margin-bottom: 0.2rem; }
+    .route-desc  { font-size: 0.8rem; color: var(--muted); line-height: 1.4; margin-bottom: 0.4rem; }
+
+    .route-warn-label {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: #fff3cd;
+      color: #9a6700;
+      padding: 0.1rem 0.45rem;
+      border-radius: 4px;
+      margin-bottom: 0.3rem;
+    }
+    .route-danger-label {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: #ffe0e0;
+      color: #c0392b;
+      padding: 0.1rem 0.45rem;
+      border-radius: 4px;
+      margin-bottom: 0.3rem;
+    }
+
+    .route-map-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--isar);
+      text-decoration: none;
+      border: 1px solid var(--isar-light);
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      margin-top: 0.25rem;
+      transition: background 0.15s;
+    }
+    .route-map-link:hover { background: #e8f4f9; }
+
     /* ─── RULES ─── */
     .rule {
       display: flex;
@@ -301,9 +374,10 @@
 
 <!-- ═══════════ HERO ═══════════ -->
 <div class="hero">
-  <p class="hero-eyebrow">🎂 33. Geburtstags-Woche</p>
+  <p class="hero-eyebrow">🎂 33. Geburtstag</p>
   <h1>Alex feiert</h1>
-  <p class="hero-sub">Drei Events — alle Infos auf einen Blick.</p>
+  <p class="hero-sub">Schlauchboot Isarfahrt - Zeit für ne Abkühlung!</p>
+  <h2>Es wird heiß! Denkt an ausreichend Wasser und Schutz gegen Sonne!</h2>
 
   <div class="wave-wrap">
     <!-- Primary wave -->
@@ -331,34 +405,9 @@
 <!-- ═══════════ CONTENT ═══════════ -->
 <div class="content">
 
-  <!-- EVENT 1: TAXISGARTEN -->
+  <!-- EVENT 1: ISARFAHRT -->
   <div class="section event-block">
-    <p class="section-label">🍻 Event 1 · Mittwoch, 24. Juni</p>
-    <h2>Lockeres Anstoßen am 24.06</h2>
-    <div class="card">
-      <div class="timeline">
-        <div class="tl-row">
-          <div class="tl-time">19:00</div>
-          <div class="tl-body">
-            <div class="tl-title">Taxisgarten</div>
-            <div class="tl-sub">Gemeinsames Anstoßen & Abhängen</div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <a class="map-btn" href="https://maps.app.goo.gl/J4AwBdtETryiC6VV6" target="_blank" rel="noopener noreferrer">
-      <span style="font-size:1.4rem;">🗺️</span>
-      <span>In Google Maps öffnen</span>
-      <span class="arrow">→</span>
-    </a>
-    <div class="tip-box">
-      💡 <span>Bringt gerne Snacks mit! Kinder und Partner sind natürlich herzlich eingeladen :)</span>
-    </div>
-  </div>
-
-  <!-- EVENT 2: ISARFAHRT -->
-  <div class="section event-block">
-    <p class="section-label">🛶 Event 2 · Samstag, 27. Juni</p>
+	<p class="section-label">🛶 Event 1 · Samstag, 27. Juni</p>
     <h2>Isarfahrt – Schlauchbootabenteuer</h2>
     
     <!-- ZEITPLAN -->
@@ -516,6 +565,86 @@
       </div>
     </div>
 
+    <!-- ROUTENPLAN -->
+    <div style="margin-bottom: 1.5rem;">
+      <p class="section-label">🗺️ Routenplan & Wichtige Stellen</p>
+      <div class="tip-box" style="margin-bottom: 0.9rem;">
+        ⚠️ <span><strong>Bitte aufmerksam lesen!</strong> Es gibt 4 Pflicht-Ausstiegsstellen. Wer sie verpasst, landet im Wehr!</span>
+      </div>
+      <div class="card">
+
+        <div class="route-item">
+          <div class="route-badge badge-start">▶</div>
+          <div class="route-text">
+            <div class="route-title">🟢 START – Einstieg Isarkanal</div>
+            <div class="route-desc">Einstieg direkt am Isarkanal bei Schäftlarn. Hier geht's los!</div>
+            <a class="route-map-link" href="https://goo.gl/maps/5JQx6ELDbfgwmxji8" target="_blank" rel="noopener">📍 In Maps öffnen</a>
+          </div>
+        </div>
+
+        <div class="route-item">
+          <div class="route-badge badge-warn">1</div>
+          <div class="route-text">
+            <span class="route-warn-label">⚠️ Aussteigen</span>
+            <div class="route-title">Links raus – unten in den Kanal</div>
+            <div class="route-desc">Links aus dem Wasser raus, kurz tragen und unten in den Kanal wieder einsetzen.</div>
+            <a class="route-map-link" href="https://goo.gl/maps/G7NcLq4AteNzLd859" target="_blank" rel="noopener">📍 In Maps öffnen</a>
+          </div>
+        </div>
+
+        <div class="route-item">
+          <div class="route-badge badge-danger">!</div>
+          <div class="route-text">
+            <span class="route-danger-label">🚨 Achtung Insel</span>
+            <div class="route-title">Links – Auf dem Kanal bleiben!</div>
+            <div class="route-desc">Links durchfahren und unbedingt auf dem Kanal bleiben. Nicht auf die Isar umsetzen auf der Insel!!</div>
+            <a class="route-map-link" href="https://goo.gl/maps/vSv3m6APvNyUSNgK9" target="_blank" rel="noopener">📍 In Maps öffnen</a>
+          </div>
+        </div>
+
+        <div class="route-item">
+          <div class="route-badge badge-warn">2</div>
+          <div class="route-text">
+            <span class="route-warn-label">⚠️ Wehr – Aussteigen</span>
+            <div class="route-title">Rechts raus – hinter dem Wehr einsetzen</div>
+            <div class="route-desc">Rechts raus und hinter dem Wehr wieder ins Wasser einsetzen.</div>
+            <a class="route-map-link" href="https://goo.gl/maps/9oXArix11ubpZpm98" target="_blank" rel="noopener">📍 In Maps öffnen</a>
+          </div>
+        </div>
+
+        <div class="route-item">
+          <div class="route-badge badge-warn">3</div>
+          <div class="route-text">
+            <span class="route-warn-label">⚠️ Wehr – Aussteigen</span>
+            <div class="route-title">Rechts raus – hinter dem Wehr einsetzen</div>
+            <div class="route-desc">Nochmals: Rechts raus und hinter dem Wehr wieder einsetzen.</div>
+            <a class="route-map-link" href="https://goo.gl/maps/i3aWCf5UpZi75cdG7" target="_blank" rel="noopener">📍 In Maps öffnen</a>
+          </div>
+        </div>
+
+        <div class="route-item">
+          <div class="route-badge badge-danger">!</div>
+          <div class="route-text">
+            <span class="route-danger-label">🚨 Achtung Flöße</span>
+            <div class="route-title">Links – Kleinen Ländenkanal einfahren</div>
+            <div class="route-desc">Links in den kleinen Ländenkanal einfahren (Ampel ignorieren).<br>
+            <strong>Mind. 30 m Abstand zu Flößen halten!!</strong><br>
+            Vorher links anhalten und Durchfahrt auf hängengebliebene Äste/Treibgut prüfen!</div>
+            <a class="route-map-link" href="https://maps.app.goo.gl/gojuCA1LPpxwqnDb7" target="_blank" rel="noopener">📍 Isarflößer in Maps</a>
+          </div>
+        </div>
+
+        <div class="route-item">
+          <div class="route-badge badge-end">🏁</div>
+          <div class="route-text">
+            <div class="route-title">ZIEL – Ausstieg Floßlände Thalkirchen</div>
+            <div class="route-desc">Ausstieg am Ende der Floßlände, vorbei an den Flößen. U6 Thalkirchen ist in der Nähe.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
     <!-- REGELN -->
     <div style="margin-bottom: 1.5rem;">
       <p class="section-label">📋 Wichtige Regeln & Infos</p>
@@ -566,7 +695,7 @@
           Ich freue mich sehr, dass ihr so zahlreich zugesagt habt und wir einen schönen Sommertag auf der Isar gemeinsam verbringen. 
         </p>
         <p style="font-size: 0.92rem; line-height: 1.6; margin-bottom: 0.6rem;">
-          <strong>Für die Miete der Boote übernehme ich einen größeren Anteil.</strong> Wenn jeder von euch noch <strong>20€</strong> beisteuert, ist der Rest komplett gedeckt. Ich versende meinen PayPal Link in der Gruppe :)
+          <strong>Für die Miete der Boote übernehme ich einen größeren Anteil.</strong> Wenn jeder von euch noch <strong>20€</strong> beisteuert, ist der Rest komplett gedeckt.
         </p>
         <p style="font-size: 0.82rem; color: #6a8fa0;">
           Sollte das für jemanden ein Problem sein, gebt mir bitte Bescheid! 🙂
@@ -577,15 +706,15 @@
 
   <!-- EVENT 3: CRÖNLEIN -->
   <div class="section event-block">
-    <p class="section-label">🎉 Event 3 · Samstag, 27. Juni</p>
-    <h2>Feier am Samstagabend</h2>
+    <p class="section-label">🎉 Event 2 · Samstag, 27. Juni</p>
+    <h2>Alex & Patrick feiern Geburtstag</h2>
     <div class="card">
       <div class="timeline">
         <div class="tl-row">
-          <div class="tl-time">19:00</div>
+          <div class="tl-time">20:00</div>
           <div class="tl-body">
             <div class="tl-title">Crönlein</div>
-            <div class="tl-sub">Gemeinsames Feiern & Anstoßen in schöner Atmosphäre. Ich feiere mit Patrick zusammen, der um 00:00 Uhr Geburtstag hat 🎉</div>
+            <div class="tl-sub">Gemeinsames Feiern & Anstoßen in schöner Atmosphäre</div>
           </div>
         </div>
       </div>
@@ -604,7 +733,7 @@
 
 <footer>
   Auf eine unvergessliche Isarfahrt! 🛶🎂<br>
-  <span style="font-size:0.75rem; opacity:0.6;">Bis Samstag! Danke, dass es Euch gibt - hab Euch lieb 🥰</span>
+  <span style="font-size:0.75rem; opacity:0.6;">Bis Samstag!</span>
 </footer>
 
 </body>
